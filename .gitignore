@@ -1,0 +1,50 @@
+# --- Terraform ---
+# Local .terraform directories
+**/.terraform/*
+
+# Terraform lock file (usually SHOULD be committed)
+# Uncomment the next line if you do NOT want to commit provider selections
+# **/.terraform.lock.hcl
+
+# State files
+**/*.tfstate
+**/*.tfstate.*
+
+# Crash logs
+crash.log
+crash.*.log
+
+# Plans
+**/*.tfplan
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# CLI config / local working files
+.terraformrc
+terraform.rc
+
+# Variable files (often contain secrets)
+**/*.tfvars
+**/*.tfvars.json
+
+# --- Editor / OS ---
+.vscode/
+.idea/
+*.code-workspace
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Python / Jupyter
+**/__pycache__/
+.ipynb_checkpoints/
+
+# Optional: keep example tfvars committed
+# !**/*.example.tfvars
